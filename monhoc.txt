@@ -1,0 +1,5 @@
+LT001,Triet Hoc,3,7.0,8.5
+TH001,Lap Trinh Web,4,8.0,7.0,9.0
+DA001,Do An Tot Nghiep,10,9.5,8.5
+LT002,Kinh Te Chinh Tri,2,5.0,6.0
+TH002,Mang May Tinh,3,7.5,6.5,8.0
